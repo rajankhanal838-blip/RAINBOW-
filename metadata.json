@@ -1,0 +1,6 @@
+{
+  "name": "AI Video Generator",
+  "description": "Generate high-fidelity cinematic videos from text prompts with customizable subtitles, atmospheric visual effects, transitions, AI voiceovers, and HD exports in one click.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
